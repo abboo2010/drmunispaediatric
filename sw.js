@@ -1,7 +1,7 @@
 /* Service worker — makes the site installable and gives a basic offline fallback.
    Pages: network-first (so CMS edits show immediately), falling back to cache offline.
    Static assets: stale-while-revalidate. Admin/CMS, Supabase and other origins are never touched. */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = 'drmunis-' + VERSION;
 const PRECACHE = ['/', '/index.html', '/about.html', '/services.html', '/contact.html',
   '/css/style.css', '/js/main.js', '/img/logo-mark.png', '/img/icons/icon-192.png'];

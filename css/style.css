@@ -584,6 +584,13 @@ footer .footer-hours li span:first-child{color:var(--ink);font-weight:500}
 .info-modal h3{font-family:'Source Serif 4',Georgia,serif;font-size:26px;line-height:1.2;color:var(--navy);margin:0 40px 14px 0}
 .info-text p{font-size:15.5px;line-height:1.65;color:var(--slate);margin:0 0 12px}
 .info-text strong{color:var(--navy)}
+.info-text ul.dd{list-style:none;margin:0 0 14px;padding:0}
+.info-text ul.dd li{position:relative;font-size:15px;line-height:1.55;color:var(--slate);padding:9px 12px 9px 38px;margin:0 0 7px;border-radius:12px}
+.info-text ul.dd li::before{position:absolute;left:12px;top:9px;width:18px;height:18px;border-radius:50%;color:#fff;font-size:11px;line-height:18px;text-align:center;font-weight:700}
+.info-text ul.dd-do li{background:#eaf5f1}
+.info-text ul.dd-do li::before{content:"\2713";background:#2f7d6d}
+.info-text ul.dd-dont li{background:#fdeeee}
+.info-text ul.dd-dont li::before{content:"\2715";background:#d23b3b}
 .info-note{font-size:12.5px;line-height:1.5;color:var(--slate);background:var(--sky-2);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:16px 0 18px}
 .info-actions{display:flex;flex-wrap:wrap;gap:10px}
 @media (max-width:640px){.info-modal-card{padding:28px 20px 22px}.info-modal h3{font-size:22px}}
